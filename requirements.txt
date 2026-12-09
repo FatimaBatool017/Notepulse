@@ -1,0 +1,8 @@
+streamlit>=1.36
+google-genai>=1.0.0
+pypdf
+python-docx
+python-pptx
+pymupdf
+youtube-transcript-api>=1.0.0
+pandas
